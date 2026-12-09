@@ -26,7 +26,7 @@ Writed with native Typescript code and no dependencies are used.
 ```
 ...
 
-import { Cp } from "@cimo/pid/dist/src/Main";
+import { Cp } from "@cimo/pid/dist/src/Main.js";
 
 // Source
 import * as ControllerTest from "../controller/Test";
@@ -44,7 +44,7 @@ ControllerTest.execute(cp);
 ```
 ...
 
-import { Cp } from "@cimo/pid/dist/src/Main";
+import { Cp } from "@cimo/pid/dist/src/Main.js";
 
 ...
 
